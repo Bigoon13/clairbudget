@@ -49,10 +49,10 @@
     </nav>
 
     <section id="dashboard" class="view active">
-      <div class="section-heading"><div><p class="eyebrow">Vue d'ensemble</p><h1>Bonjour, votre budget respire.</h1><p id="periodLabel" class="muted"></p></div><button id="quickAdd" class="btn btn-primary"><i data-lucide="plus"></i>Ajouter une opération</button></div>
+      <div class="section-heading"><div><p class="eyebrow">Vue d'ensemble</p><h1>Bonjour, votre budget respire.</h1><p id="periodLabel" class="muted"></p><div class="period-nav"><button id="prevPeriod" class="icon-button" aria-label="Période précédente"><i data-lucide="chevron-left"></i></button><button id="nextPeriod" class="icon-button" aria-label="Période suivante"><i data-lucide="chevron-right"></i></button></div></div><button id="quickAdd" class="btn btn-primary"><i data-lucide="plus"></i>Ajouter une opération</button></div>
       <div class="kpi-grid">
-        <article class="kpi-card income"><span class="kpi-icon"><i data-lucide="arrow-down-left"></i></span><div><p>Revenus totaux</p><strong id="incomeKpi">0 €</strong><small>Cette période</small></div></article>
-        <article class="kpi-card expense"><span class="kpi-icon"><i data-lucide="arrow-up-right"></i></span><div><p>Dépenses totales</p><strong id="expenseKpi">0 €</strong><small>Cette période</small></div></article>
+        <article class="kpi-card income"><span class="kpi-icon"><i data-lucide="arrow-down-left"></i></span><div><p>Revenus totaux</p><strong id="incomeKpi">0 €</strong><small id="incomeCmp">Cette période</small></div></article>
+        <article class="kpi-card expense"><span class="kpi-icon"><i data-lucide="arrow-up-right"></i></span><div><p>Dépenses totales</p><strong id="expenseKpi">0 €</strong><small id="expenseCmp">Cette période</small></div></article>
         <article class="kpi-card balance"><span class="kpi-icon"><i data-lucide="landmark"></i></span><div><p>Solde actuel</p><strong id="balanceKpi">0 €</strong><small>Depuis le début</small></div></article>
         <article class="kpi-card savings"><span class="kpi-icon"><i data-lucide="piggy-bank"></i></span><div><p>Taux d'épargne</p><strong id="savingsKpi">0 %</strong><small>Cette période</small></div></article>
         <article class="kpi-card balance"><span class="kpi-icon"><i data-lucide="circle-dollar-sign"></i></span><div><p>Reste à arbitrer</p><strong id="remainingKpi">0 €</strong><small>Revenus − dépenses − épargne</small></div></article>
