@@ -45,6 +45,7 @@
       <a class="tab active" href="#dashboard"><i data-lucide="layout-dashboard"></i>Tableau de bord</a>
       <a class="tab" href="#transactions"><i data-lucide="arrow-left-right"></i>Transactions</a>
       <a class="tab" href="#projects"><i data-lucide="piggy-bank"></i>Épargne & projets</a>
+      <a class="tab" href="#analysis"><i data-lucide="search"></i>Analyse</a>
       <a class="tab" href="#settings"><i data-lucide="settings-2"></i>Réglages</a>
     </nav>
 
@@ -73,6 +74,14 @@
 
     <section id="projects" class="view">
       <div class="section-heading"><div><p class="eyebrow">Épargne et objectifs</p><h1>Épargne & projets</h1><p class="muted">Suivez vos comptes, vos versements et vos objectifs.</p></div><button id="addProject" class="btn btn-primary"><i data-lucide="plus"></i>Nouvel objectif</button></div><article class="panel savings-section"><div class="panel-head"><div><h2>Mes comptes d’épargne</h2><p>Solde initial, versements et retraits.</p></div></div><div id="savingsOverview" class="account-list"></div></article><div class="subsection-heading"><div><p class="eyebrow">Objectifs</p><h2>Mes projets</h2></div></div><div id="projectsGrid" class="projects-grid"></div><p id="noProjects" class="empty-state hidden">Créez votre premier projet pour commencer.</p>
+    </section>
+
+    <section id="analysis" class="view">
+      <div class="section-heading"><div><p class="eyebrow">Comprendre</p><h1>Où va mon argent ?</h1><p id="analysisPeriod" class="muted"></p></div></div>
+      <article class="panel"><div class="panel-head"><div><h2>Écarts par catégorie</h2><p id="gapSubtitle"></p></div></div><div id="gapList"></div></article>
+      <article class="panel"><div class="panel-head"><div><h2>Plus grosses dépenses</h2><p>Les 5 plus importantes de la période</p></div></div><div id="topExpenses"></div></article>
+      <article class="panel"><div class="panel-head"><div><h2>Dépenses qui reviennent</h2><p>Libellés saisis plusieurs fois</p></div></div><div id="frequentNotes"></div></article>
+      <article class="panel"><div class="panel-head"><div><h2>Petites dépenses</h2><p>Leur total cumulé sur la période</p></div><label>Seuil (€)<input id="smallThreshold" type="number" min="1" step="1"></label></div><div id="smallSpend"></div></article>
     </section>
 
     <section id="settings" class="view">
