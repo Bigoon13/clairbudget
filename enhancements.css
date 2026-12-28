@@ -7,3 +7,5 @@
 .tab[href="#transactions"]{--t:#1e88e5}.tab[href="#projects"]{--t:#18a675}.tab[href="#analysis"]{--t:#f39b44}.tab[href="#settings"]{--t:#7a849c}.tab[href="#dashboard"]{--t:#635bff}.tab.active,.tab:hover{color:var(--t,var(--primary));border-color:var(--t,var(--primary))}
 #transactions .eyebrow{color:#1e88e5}#projects .eyebrow{color:#18a675}#analysis .eyebrow{color:#f39b44}#settings .eyebrow{color:#7a849c}
 .first-run{margin-bottom:16px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-color:var(--primary)}
+.split-row .dot{display:inline-block;width:10px;height:10px;margin-right:8px;vertical-align:middle}.dot.seg-rest{box-shadow:inset 0 0 0 1px var(--muted)}
+.fab-mini[href="#analysis"]{--c:#e05163}.fab-mini[href="#settings"]{--c:#f39b44}.tab[href="#analysis"]{--t:#e05163}.tab[href="#settings"]{--t:#f39b44}#analysis .eyebrow{color:#e05163}#settings .eyebrow{color:#f39b44}
